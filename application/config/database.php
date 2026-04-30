@@ -75,9 +75,9 @@ $query_builder = TRUE;
 
 
 
-$datab = 'db_mikkostore';
-$dbusername = 'root';
-$dbPassword = '';
+$datab = 'u859692781_pos';
+$dbusername = 'u859692781_pos';
+$dbPassword = 'Pos!051824';
 $host = 'localhost';
 
 
@@ -89,17 +89,17 @@ $parsed_url = parse_url($referrer);
 $calling_url = isset($parsed_url['host']) ? $parsed_url['host'] : 'Unknown';
 
 
-if (strpos($calling_url, 'mikkostore') !== false) {
-	$datab = 'db_mikkostore';
-	$dbusername = 'mikkostore1';
-	$dbPassword = 'Thequick!123';
-	$host = 'adrienecarreamigable0115516.ipagemysql.com';
-}else if(strpos($calling_url, 'mpjbuilders') !== false){
-	$datab = 'db_mpjbuilders';
-	$dbusername = 'mpjbuilders';
-	$dbPassword = 'mpjbuilders';
-	$host = 'adrienecarreamigable0115516.ipagemysql.com';
-}
+// if (strpos($calling_url, 'mikkostore') !== false) {
+// 	$datab = 'db_mikkostore';
+// 	$dbusername = 'mikkostore1';
+// 	$dbPassword = 'Thequick!123';
+// 	$host = 'adrienecarreamigable0115516.ipagemysql.com';
+// }else if(strpos($calling_url, 'mpjbuilders') !== false){
+// 	$datab = 'db_mpjbuilders';
+// 	$dbusername = 'mpjbuilders';
+// 	$dbPassword = 'mpjbuilders';
+// 	$host = 'adrienecarreamigable0115516.ipagemysql.com';
+// }
 
 
 
